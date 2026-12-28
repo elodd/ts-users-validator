@@ -1,5 +1,7 @@
 # TS User Validator
 
+[![ci](https://github.com/elodd/ts-sample/actions/workflows/ci.yml/badge.svg)](https://github.com/elodd/ts-sample/actions/workflows/ci.yml)
+
 A small TypeScript CLI that reads a JSON file of users, validates every record with type guards, and prints a per-role summary. Built as a sample of strict TypeScript with runtime validation.
 
 ## Requirements
